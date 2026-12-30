@@ -1,2 +1,2 @@
 // Ganti teks di antara tanda petik dengan link aplikasi web Google Anda (berakhiran /exec).
-window.LINK_EXEC = 'TEMPEL_LINK_EXEC_DI_SINI';
+window.LINK_EXEC = 'https://script.google.com/macros/s/AKfycbyNvJZzgkVWoOF3fEa8wIGzHd4M_4tyrLTDp7kra8wxFhr0qpJT-BQBOVJX0NjoWCj_/exec';
